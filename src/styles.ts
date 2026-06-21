@@ -23,7 +23,7 @@ export const GlobalStyle = createGlobalStyle`
   body, #root {
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    min-height: 100vh;
     font-family: 'Roboto Mono', monospace;
     background-color: ${Colors.bgBlack};
     color: ${Colors.white};

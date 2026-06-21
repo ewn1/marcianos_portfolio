@@ -9,8 +9,8 @@ export const ContentContainer = styled.div`
 
   button {
     font-family: 'Roboto Mono', monospace;
-    width: 30%;
-    max-width: 90%;
+    width: 100%;
+    max-width: 320px;
     background-color: ${Colors.purple};
     padding: 16px;
     margin-bottom: 16px;
@@ -30,7 +30,33 @@ export const ContentContainer = styled.div`
     }
 
     @media (max-width: ${breakpoints.tablet}) {
-      width: 70%;
+      max-width: 280px;
     }
+  }
+`
+
+export const SpaceDev = styled.img`
+  position: absolute;
+  right: 10%;
+  bottom: 15%;
+  height: 350px;
+  pointer-events: none;
+
+  animation: flutuarEspacial 6s ease-in-out infinite;
+
+  @keyframes flutuarEspacial {
+    0% {
+      transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-15px) rotate(2deg);
+    }
+    100% {
+      transform: translateY(0px) rotate(0deg);
+    }
+  }
+
+  @media (max-width: ${breakpoints.tablet}) {
+    display: none;
   }
 `
