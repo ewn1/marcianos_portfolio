@@ -5,6 +5,7 @@ export const Colors = {
   purple: '#7f5af0',
   lightPurple: '#b498ff',
   white: '#fffffe',
+  warningYellow: '#f1fa8c',
 }
 
 export const breakpoints = {
@@ -18,6 +19,10 @@ export const GlobalStyle = createGlobalStyle`
     padding: 0;
     box-sizing: border-box;
     list-style: none;
+  }
+
+  html {
+  overflow-y: scroll;
   }
 
   body, #root {

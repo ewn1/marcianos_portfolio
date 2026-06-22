@@ -9,10 +9,14 @@ export const HeaderContainer = styled.div`
   margin-top: 40px;
 
   img {
-    max-height: 136px;
+    width: 136px;
+    height: 136px;
+
     border-radius: 50%;
     border: 2px solid ${Colors.purple};
     margin-bottom: 18px;
+    object-fit: cover;
+    object-position: center;
   }
 
   p {
