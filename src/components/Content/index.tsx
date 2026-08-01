@@ -34,15 +34,16 @@ const Content = () => {
         <S.AboutMeBox>
           <h3>&gt; carregando_perfil...</h3>
           <p>
-            Olá, meu nome é Edwin Marciano. Sou um desenvolvedor Front-End com
-            bagagem profissional madura e focado em construir interfaces
-            modernas, escaláveis, criativas e de alto impacto visual.
+            Olá, meu nome é Edwin Marciano. Sou um Engenheiro de Software Full
+            Stack com bagagem profissional madura, focado em projetar aplicações
+            robustas, escaláveis e de alto impacto visual — do código do
+            servidor à interface do usuário.
             <br />
             <br />
-            Unindo meu domínio do ecossistema React/TypeScript a testes
-            rigorosos (Cypress/Jest), garanto aplicações fluidas e altamente
-            resilientes contra falhas. Atualmente, expando minha órbita para o
-            Full Stack através da especialização em Python pela EBAC.
+            Unindo meu domínio do ecossistema React/TypeScript no Front-End à
+            solidez do Python e Django no Back-End, e garantindo resiliência com
+            testes automatizados e containerização (Docker), entrego sistemas
+            completos, seguros e prontos para produção.
             <br />
             <br />
             Procura um especialista para transformar suas ideias em código

@@ -30,6 +30,7 @@ export const ContentContainer = styled.div`
   position: relative;
 
   button {
+    -webkit-tap-highlight-color: transparent;
     font-family: 'Roboto Mono', monospace;
     width: 100%;
     max-width: 320px;
@@ -175,6 +176,7 @@ export const ProjectCard = styled.div`
   }
 
   a {
+    display: block;
     font-size: 13px;
     color: ${Colors.purple};
     text-decoration: none;

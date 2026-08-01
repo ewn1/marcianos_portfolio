@@ -1,35 +1,54 @@
 import * as S from '../Content/styles'
 
-// Aqui você vai colocar os links reais do GitHub ou do Deploy dos seus projetos
 const projectsData = [
   {
     id: 1,
-    title: 'EPlay',
+    title: 'True is Tough',
     description:
-      'Plataforma completa de e-commerce de jogos desenvolvida em React com TypeScript, Redux e Styled Components.',
-    link: 'https://e-commerce-eplay.vercel.app/',
+      'Rede social inspirada no Twitter desenvolvida com arquitetura full-stack (React, TypeScript, Django REST Framework, PostgreSQL) e deploy em nuvem.',
+    deploy: 'https://trueistough.vercel.app/',
+    github: 'https://github.com/ewn1/marcianos_social_media-tit',
   },
   {
     id: 2,
-    title: 'EFood',
+    title: 'EPlay',
     description:
-      'Aplicativo de delivery de comida com checkout completo, carrinho dinâmico e integração de APIs.',
-    link: 'https://e-commerce-efood-six.vercel.app/',
+      'Plataforma completa de e-commerce de jogos desenvolvida em React com TypeScript, Redux e Styled Components.',
+    deploy: 'https://e-commerce-eplay.vercel.app/',
+    github: 'https://github.com/ewn1/e-commerce_eplay',
   },
   {
     id: 3,
-    title: 'Gerenciador de Contatos',
+    title: 'EFood',
     description:
-      'Aplicação CRUD para gerenciamento de contatos utilizando React, Redux para estado global e persistência de dados no localStorage do navegador.',
-    link: 'https://lista-contatos-gamma-beryl.vercel.app/',
+      'Aplicativo de delivery de comida com checkout completo, carrinho dinâmico e integração de APIs.',
+    deploy: 'https://e-commerce-efood-six.vercel.app/',
+    github: 'https://github.com/ewn1/e-commerce_efood',
   },
   {
     id: 4,
+    title: 'Gerenciador de Contatos',
+    description:
+      'Aplicação CRUD para gerenciamento de contatos utilizando React, Redux para estado global e persistência de dados no localStorage do navegador.',
+    deploy: 'https://lista-contatos-gamma-beryl.vercel.app/',
+    github: 'https://github.com/ewn1/ebac-task-gerenciamento_contatos',
+  },
+  {
+    id: 5,
     title: 'WeePaper&3D',
     description:
       'E-commerce personalizado e responsivo desenvolvido sob medida para a loja de papelaria e impressões 3D.',
-    link: 'https://weepaper3d.vercel.app/',
+    deploy: 'https://weepaper3d.vercel.app/',
+    github: 'https://github.com/ewn1/e-commerce_weepaper',
     status: 'em_andamento',
+  },
+  {
+    id: 6,
+    title: 'Disney Landing Page',
+    description:
+      'Landing page inspirada no site da Disney, desenvolvida com HTML, SCSS e Javascript',
+    deploy: 'https://landingpage-disney.vercel.app/',
+    github: 'https://github.com/ewn1/ebac-course-disney_landing_page',
   },
 ]
 
@@ -47,9 +66,14 @@ const ProjectsList = () => {
               )}
             </div>
             <p>{project.description}</p>
-            <a href={project.link} target="_blank" rel="noreferrer">
-              &gt; acessar_projeto
-            </a>
+            <div className="card-links">
+              <a href={project.deploy} target="_blank" rel="noreferrer">
+                &gt; acessar_projeto
+              </a>
+              <a href={project.github} target="_blank" rel="noreferrer">
+                &gt; acessar_no_github
+              </a>
+            </div>
           </S.ProjectCard>
         ))}
       </S.ProjectsGrid>
