@@ -39,7 +39,7 @@ const projectsData = [
     description:
       'E-commerce personalizado e responsivo desenvolvido sob medida para a loja de papelaria e impressões 3D.',
     deploy: 'https://weepaper3d.vercel.app/',
-    github: 'https://github.com/ewn1/e-commerce_weepaper',
+    github: 'https://github.com/ewn1/e-commerce_weepaper3d',
     status: 'em_andamento',
   },
   {
