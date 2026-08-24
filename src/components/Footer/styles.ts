@@ -9,6 +9,8 @@ export const FooterContainer = styled.div`
   color: ${Colors.white};
   font-size: 14px;
   padding: 24px;
+  position: relative;
+  z-index: 1;
 
   @media (max-width: ${breakpoints.tablet}) {
     text-align: center;

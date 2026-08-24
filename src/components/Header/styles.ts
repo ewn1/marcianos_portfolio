@@ -13,7 +13,7 @@ export const HeaderContainer = styled.div`
     height: 136px;
 
     border-radius: 50%;
-    border: 2px solid ${Colors.purple};
+    border: 1px solid ${Colors.purple};
     margin-bottom: 18px;
     object-fit: cover;
     object-position: center;

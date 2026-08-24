@@ -34,10 +34,15 @@ export const ContentContainer = styled.div`
     font-family: 'Roboto Mono', monospace;
     width: 100%;
     max-width: 320px;
-    background-color: ${Colors.purple};
+
+    background-color: rgba(${Colors.buttonBg});
+    backdrop-filter: blur(12px); /* Desfoque do fundo (galáxia) */
+    -webkit-backdrop-filter: blur(12px); /* Suporte para Safari */
+    border: 1px solid ${Colors.purple};
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
     padding: 16px;
     margin-bottom: 16px;
-    border: none;
     border-radius: 24px;
     color: ${Colors.white};
     font-size: 16px;
@@ -45,11 +50,21 @@ export const ContentContainer = styled.div`
     cursor: pointer;
     transition:
       background 0.3s ease,
-      transform 0.2s ease;
+      transform 0.2s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
 
     &:hover {
-      background-color: ${Colors.lightPurple};
-      box-shadow: 0 0 10px ${Colors.lightPurple};
+      background-color: rgba(127, 90, 240, 0.25);
+      border-color: ${Colors.pinkNeon};
+      box-shadow:
+        0 0 20px rgba(255, 121, 198, 0.4),
+        0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      transform: translateY(-2px);
+    }
+
+    &:active {
+      transform: translateY(0);
     }
 
     @media (max-width: ${breakpoints.tablet}) {
@@ -185,8 +200,8 @@ export const ProjectCard = styled.div`
     transition: color 0.2s ease;
 
     &:hover {
-      color: ${Colors.lightPurple};
-      text-shadow: 0 0 5px ${Colors.lightPurple};
+      color: ${Colors.pinkNeon};
+      text-shadow: 0 0 5px ${Colors.pinkNeon};
     }
   }
 `
@@ -229,8 +244,8 @@ export const ContactList = styled.ul`
       text-shadow 0.2s ease;
 
     &:hover {
-      color: ${Colors.purple};
-      text-shadow: 0 0 8px ${Colors.lightPurple};
+      color: ${Colors.pinkNeon};
+      text-shadow: 0 0 8px ${Colors.pinkNeon};
     }
   }
 

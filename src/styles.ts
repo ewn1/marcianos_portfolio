@@ -1,11 +1,21 @@
 import { createGlobalStyle } from 'styled-components'
 
 export const Colors = {
-  bgBlack: '#16161a',
+  bgBlack: '#000000',
   purple: '#7f5af0',
   lightPurple: '#b498ff',
+  pinkNeon: '#ff79c6',
   white: '#fffffe',
   warningYellow: '#f1fa8c',
+  buttonBg: '127, 90, 240, 0.12', // Roxo translúcido para os botões
+
+  // cores para a galáxia
+  starWhite: '#f8fafc',
+  silverLight: '#e2e8f0',
+  silver: '#cbd5e1',
+  stellarBlue: '#8be9fd',
+  spaceGray: '#94a3b8',
+  dustGray: '#64748b',
 }
 
 export const breakpoints = {
@@ -22,7 +32,7 @@ export const GlobalStyle = createGlobalStyle`
   }
 
   html {
-  overflow-y: scroll;
+    overflow-y: scroll;
   }
 
   body, #root {
@@ -39,6 +49,9 @@ export const GlobalStyle = createGlobalStyle`
     max-width: 1024px;
     width: 100%;
     margin: 0 auto;
+
+    position: relative;
+    z-index: 1;
 
     @media (max-width: ${breakpoints.desktop}) {
       max-width: 80%;
