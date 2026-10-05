@@ -35,19 +35,15 @@ const Content = () => {
           <h3>&gt; carregando_perfil...</h3>
           <p>
             Olá, meu nome é Edwin Marciano. Sou um Engenheiro de Software Full
-            Stack e Bacharel em Relações Internacionais, com inglês fluente e
-            sólida bagagem em gestão comercial B2B.
+            Stack com foco em React, TypeScript, Python e Django. Construo
+            produtos web do banco de dados à interface, com código limpo,
+            testado e pronto para produção.
             <br />
             <br />
-            Combinando uma mentalidade analítica e foco na experiência do
-            cliente (Customer Centric), conecto ecossistemas dinâmicos unindo
-            meu domínio do ecossistema React/TypeScript no Front-End à solidez
-            do Python e Django no Back-End, e garantindo resiliência com testes
-            automatizados e containerização (Docker), entrego sistemas
-            completos, seguros e prontos para produção. Tenho facilidade em
-            traduzir requisitos de negócios em soluções técnicas, e sou
-            apaixonado por criar produtos digitais que impactam positivamente a
-            vida das pessoas.
+            Sou Bacharel em Relações Internacionais, tenho inglês avançado e
+            bagagem em gestão comercial B2B. Isso me ajuda a traduzir requisitos
+            de negócio em soluções técnicas e a manter o usuário no centro das
+            decisões.
             <br />
             <br />
             Procura um especialista para transformar suas ideias em código
