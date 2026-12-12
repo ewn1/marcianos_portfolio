@@ -34,8 +34,8 @@ const Content = () => {
         <S.AboutMeBox>
           <h3>&gt; carregando_perfil...</h3>
           <p>
-            Olá, meu nome é Edwin Marciano. Sou um Engenheiro de Software Full
-            Stack com foco em React, TypeScript, Python e Django. Construo
+            Olá, meu nome é Edwin Marciano. Sou um Desenvolvedor de Software
+            Full Stack com foco em React, TypeScript, Python e Django. Construo
             produtos web do banco de dados à interface, com código limpo,
             testado e pronto para produção.
             <br />
