@@ -60,15 +60,6 @@ const projectsData = [
   },
   {
     id: 8,
-    title: 'WeePaper&3D',
-    description:
-      'E-commerce personalizado e responsivo desenvolvido sob medida para a loja de papelaria e impressões 3D.',
-    deploy: 'https://weepaper3d.vercel.app/',
-    github: 'https://github.com/ewn1/e-commerce_weepaper3d',
-    status: 'em_andamento',
-  },
-  {
-    id: 9,
     title: 'Disney Landing Page',
     description:
       'Landing page inspirada no site da Disney, desenvolvida com HTML, SCSS e Javascript',
